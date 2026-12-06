@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/tummyhurty/id6742044938">
+  <a href="https://apps.apple.com/us/app/tummyhurty-food-diary/id6759481273">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="40" alt="Download on the App Store" />
   </a>
 </p>
@@ -38,7 +38,7 @@ Built with Expo (React Native) + Rails. AI-powered by Gemini and Claude.
 ## Links
 
 - 🌐 [tummyhurty.com](https://tummyhurty.com)
-- 📱 [App Store](https://apps.apple.com/app/tummyhurty/id6742044938)
+- 📱 [App Store](https://apps.apple.com/us/app/tummyhurty-food-diary/id6759481273)
 
 ---
 
